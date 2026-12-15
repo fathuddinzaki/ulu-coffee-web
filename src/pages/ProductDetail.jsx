@@ -3,16 +3,18 @@ import { useParams, Link, useNavigate } from 'react-router-dom';
 import { initialProducts, formatRupiah } from '../data/products';
 import { useCart } from '../context/CartContext';
 import { ProductCard } from '../components/ProductCard';
+import { CartImageBadge } from '../components/CartImageBadge';
 import { ArrowLeft, ShoppingBag, Zap, Star, ShieldCheck, Heart } from 'lucide-react';
 
 export const ProductDetail = () => {
   const { id } = useParams();
   const navigate = useNavigate();
-  const { addToCart } = useCart();
+  const { cart, addToCart } = useCart();
   const [quantity, setQuantity] = useState(1);
   const [isLiked, setIsLiked] = useState(false);
 
   const product = initialProducts.find((p) => p.id === Number(id));
+  const cartItem = product ? cart.find((item) => item.id === product.id) : null;
 
   if (!product) {
     return (

@@ -1,16 +1,25 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 import { formatRupiah } from '../data/products';
+import { CartImageBadge } from './CartImageBadge';
 import { Plus, Star } from 'lucide-react';
 
 export const ProductCard = ({ product }) => {
-  const { addToCart } = useCart();
+  const { cart, addToCart } = useCart();
+  const navigate = useNavigate();
+  const cartItem = cart.find((item) => item.id === product.id);
 
   const handleAddClick = (e) => {
     e.preventDefault();
     e.stopPropagation();
     addToCart(product, 1);
+  };
+
+  const handleCartBadgeClick = (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    navigate('/cart');
   };
 
   return (

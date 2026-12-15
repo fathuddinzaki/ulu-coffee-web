@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { useOrders } from '../context/OrderContext';
 import { initialProducts, formatRupiah, categories } from '../data/products';
+import { CartImageBadge } from '../components/CartImageBadge';
 import { ShoppingCart, CheckCircle, Clock, XCircle, Search, MessageSquare, Plus, Trash2, Printer } from 'lucide-react';
 import { Navigate } from 'react-router-dom';
 
