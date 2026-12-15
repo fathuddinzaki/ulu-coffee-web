@@ -1,17 +1,13 @@
 {
-  "name": "ulu-coffe",
+  "name": "ulu-coffee-pos",
   "version": "1.0.0",
-  "description": "Ulu Coffee E-commerce project",
+  "description": "Sistem Point of Sale (POS) Ulu Coffee",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
   },
-  "bugs": {
-    "url": "https://github.com/fathuddinzaki/ulu-coffee-web/issues"
-  },
-  "homepage": "https://github.com/fathuddinzaki/ulu-coffee-web#readme",
   "dependencies": {
     "@vitejs/plugin-react": "^6.3.0",
     "lucide-react": "^1.71.0",

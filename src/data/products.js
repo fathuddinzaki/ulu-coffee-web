@@ -1,212 +1,191 @@
+export const PRODUCT_CATEGORIES = ['Kopi', 'Non Kopi', 'Makanan', 'Snack'];
+
+export const CATEGORY_CODES = {
+  Kopi: 'KOP',
+  'Non Kopi': 'NON',
+  Makanan: 'MKN',
+  Snack: 'SNK'
+};
+
 export const initialProducts = [
   {
     id: 1,
-    name: "Espresso",
+    sku: 'ULU-KOP-001',
+    name: 'Espresso',
     price: 20000,
-    image: "/assets/img/Espresso.jpeg",
-    description: "Kopi Espresso murni dengan biji kopi arabika pilihan terbaik diekstrak bertekanan tinggi.",
-    category: "Kopi",
-    stock: 50,
-    rating: 4.8,
-    isFeatured: true
+    image: '/assets/img/Espresso.jpeg',
+    description: 'Kopi espresso murni dari biji arabika pilihan yang diekstrak bertekanan tinggi.',
+    category: 'Kopi',
+    stock: 50
   },
   {
     id: 2,
-    name: "Americano",
+    sku: 'ULU-KOP-002',
+    name: 'Americano',
     price: 22000,
-    image: "/assets/img/americano.jpeg",
-    description: "Classic Americano untuk pecinta kopi hitam yang menginginkan rasa kopi bold dan bersih.",
-    category: "Kopi",
-    stock: 50,
-    rating: 4.7,
-    isFeatured: false
+    image: '/assets/img/americano.jpeg',
+    description: 'Americano klasik untuk pecinta kopi hitam dengan rasa bold dan bersih.',
+    category: 'Kopi',
+    stock: 50
   },
   {
     id: 3,
-    name: "Kopi Susu Ulu",
+    sku: 'ULU-KOP-003',
+    name: 'Kopi Susu Ulu',
     price: 25000,
-    image: "/assets/img/kopsuulu.jpeg",
-    description: "Signature Kopi Susu Ulu dengan racikan house blend premium dan sirup gula aren murni.",
-    category: "Kopi",
-    stock: 100,
-    rating: 5.0,
-    isFeatured: true
+    image: '/assets/img/kopsuulu.jpeg',
+    description: 'Signature Kopi Susu Ulu dengan house blend premium dan gula aren murni.',
+    category: 'Kopi',
+    stock: 100
   },
   {
     id: 4,
-    name: "Kopi Susu Caramel",
+    sku: 'ULU-KOP-004',
+    name: 'Kopi Susu Caramel',
     price: 28000,
-    image: "/assets/img/kopsucaramel.jpeg",
-    description: "Kopi Susu lembut dengan sentuhan karamel manis gurih yang memanjakan lidah.",
-    category: "Kopi",
-    stock: 50,
-    rating: 4.9,
-    isFeatured: true
+    image: '/assets/img/kopsucaramel.jpeg',
+    description: 'Kopi susu lembut dengan sentuhan karamel manis gurih.',
+    category: 'Kopi',
+    stock: 50
   },
   {
     id: 5,
-    name: "Matcha Latte",
+    sku: 'ULU-NON-001',
+    name: 'Matcha Latte',
     price: 30000,
-    image: "/assets/img/Matcha.jpeg",
-    description: "Minuman matcha serbuk Jepang premium dipadu dengan susu segar yang creamy dan harum.",
-    category: "Non Kopi",
-    stock: 50,
-    rating: 4.9,
-    isFeatured: true
+    image: '/assets/img/Matcha.jpeg',
+    description: 'Matcha Jepang premium dipadu susu segar yang creamy dan harum.',
+    category: 'Non Kopi',
+    stock: 50
   },
   {
     id: 6,
-    name: "Es Teh Manis Ulu",
+    sku: 'ULU-NON-002',
+    name: 'Es Teh Manis Ulu',
     price: 10000,
-    image: "/assets/img/esteh.jpeg",
-    description: "Es teh manis racikan daun teh pilihan segar penyejuk dahaga di cuaca panas.",
-    category: "Non Kopi",
-    stock: 100,
-    rating: 4.6,
-    isFeatured: false
+    image: '/assets/img/esteh.jpeg',
+    description: 'Es teh manis racikan daun teh pilihan yang segar.',
+    category: 'Non Kopi',
+    stock: 100
   },
   {
     id: 7,
-    name: "Mie Goreng Spesial",
+    sku: 'ULU-MKN-001',
+    name: 'Mie Goreng Spesial',
     price: 20000,
-    image: "/assets/img/MieGoreng.jpeg",
-    description: "Mie goreng nikmat disajikan hangat dengan telur mata sapi, sayuran segar dan bumbu khas.",
-    category: "Makanan",
-    stock: 40,
-    rating: 4.8,
-    isFeatured: false
+    image: '/assets/img/MieGoreng.jpeg',
+    description: 'Mie goreng hangat dengan telur mata sapi, sayuran segar, dan bumbu khas.',
+    category: 'Makanan',
+    stock: 40
   },
   {
     id: 8,
-    name: "Mie Rebus Spesial",
+    sku: 'ULU-MKN-002',
+    name: 'Mie Rebus Spesial',
     price: 20000,
-    image: "/assets/img/mierebus.jpeg",
-    description: "Mie rebus berkuah kaldu gurih hangat dengan telur, sawi, dan taburan bawang goreng.",
-    category: "Makanan",
-    stock: 40,
-    rating: 4.7,
-    isFeatured: false
+    image: '/assets/img/mierebus.jpeg',
+    description: 'Mie rebus berkuah kaldu gurih dengan telur, sawi, dan bawang goreng.',
+    category: 'Makanan',
+    stock: 40
   },
   {
     id: 9,
-    name: "Nasi Ayam Sambal",
+    sku: 'ULU-MKN-003',
+    name: 'Nasi Ayam Sambal',
     price: 28000,
-    image: "/assets/img/nasiay.jpeg",
-    description: "Nasi pulen hangat dengan ayam goreng berbumbu rempah lezat dan sambal pedas nagih.",
-    category: "Makanan",
-    stock: 30,
-    rating: 4.9,
-    isFeatured: false
+    image: '/assets/img/nasiay.jpeg',
+    description: 'Nasi hangat dengan ayam goreng berbumbu rempah dan sambal pedas.',
+    category: 'Makanan',
+    stock: 30
   },
   {
     id: 10,
-    name: "Nasi Sosis Goreng",
+    sku: 'ULU-MKN-004',
+    name: 'Nasi Sosis Goreng',
     price: 25000,
-    image: "/assets/img/nasisos.jpeg",
-    description: "Nasi putih hangat dengan potongan sosis sapi panggang gurih dan saus spesial.",
-    category: "Makanan",
-    stock: 30,
-    rating: 4.6,
-    isFeatured: false
+    image: '/assets/img/nasisos.jpeg',
+    description: 'Nasi putih hangat dengan sosis sapi panggang gurih dan saus spesial.',
+    category: 'Makanan',
+    stock: 30
   },
   {
     id: 11,
-    name: "Risol Mayo Crispy",
+    sku: 'ULU-SNK-001',
+    name: 'Risol Mayo Crispy',
     price: 15000,
-    image: "/assets/img/Risol.jpeg",
-    description: "Risol isi mayonaise, smoked beef, dan telur yang renyah di luar, lembut lumer di dalam.",
-    category: "Snack",
-    stock: 50,
-    rating: 4.8,
-    isFeatured: false
+    image: '/assets/img/Risol.jpeg',
+    description: 'Risol isi mayones, smoked beef, dan telur; renyah di luar, lembut di dalam.',
+    category: 'Snack',
+    stock: 50
   },
   {
     id: 12,
-    name: "Kentang Goreng French Fries",
+    sku: 'ULU-SNK-002',
+    name: 'Kentang Goreng French Fries',
     price: 18000,
-    image: "/assets/img/kentang.jpeg",
-    description: "Kentang goreng renyah keemasan bertabur garam gurih, disajikan dengan saus cocolan.",
-    category: "Snack",
-    stock: 50,
-    rating: 4.7,
-    isFeatured: false
+    image: '/assets/img/kentang.jpeg',
+    description: 'Kentang goreng renyah bertabur garam gurih dengan saus cocolan.',
+    category: 'Snack',
+    stock: 50
   },
   {
     id: 13,
-    name: "Cireng Bumbu Rujak",
+    sku: 'ULU-SNK-003',
+    name: 'Cireng Bumbu Rujak',
     price: 15000,
-    image: "/assets/img/cireng.jpeg",
-    description: "Cireng renyah kenyal khas Bandung disajikan hangat dengan bumbu rujak pedas manis asam.",
-    category: "Snack",
-    stock: 50,
-    rating: 4.8,
-    isFeatured: false
+    image: '/assets/img/cireng.jpeg',
+    description: 'Cireng renyah kenyal khas Bandung dengan bumbu rujak pedas manis.',
+    category: 'Snack',
+    stock: 50
   },
   {
     id: 14,
-    name: "Red Velvet Latte",
+    sku: 'ULU-NON-003',
+    name: 'Red Velvet Latte',
     price: 30000,
-    image: "/assets/img/Redvelvet.jpeg",
-    description: "Minuman cokelat manis aroma kue red velvet dengan kombinasi susu lembut menggoda.",
-    category: "Non Kopi",
-    stock: 40,
-    rating: 4.8,
-    isFeatured: false
+    image: '/assets/img/Redvelvet.jpeg',
+    description: 'Minuman cokelat manis aroma red velvet dengan susu lembut.',
+    category: 'Non Kopi',
+    stock: 40
   },
   {
     id: 15,
-    name: "Fresh Lemon Tea",
+    sku: 'ULU-NON-004',
+    name: 'Fresh Lemon Tea',
     price: 18000,
-    image: "/assets/img/lemon.jpeg",
-    description: "Teh segar diperas dengan lemon asli menghadirkan kesegaran vitamin C alami.",
-    category: "Non Kopi",
-    stock: 50,
-    rating: 4.7,
-    isFeatured: false
+    image: '/assets/img/lemon.jpeg',
+    description: 'Teh segar dengan perasan lemon asli yang kaya vitamin C.',
+    category: 'Non Kopi',
+    stock: 50
   },
   {
     id: 16,
-    name: "Strawberry Mojito",
+    sku: 'ULU-NON-005',
+    name: 'Strawberry Mojito',
     price: 28000,
-    image: "/assets/img/strawberimajito.jpeg",
-    description: "Mocktail sparkling menyegarkan dengan sirup stroberi alami, daun mint, dan soda dingin.",
-    category: "Non Kopi",
-    stock: 40,
-    rating: 4.9,
-    isFeatured: false
+    image: '/assets/img/strawberimajito.jpeg',
+    description: 'Mocktail sparkling dengan sirup stroberi, daun mint, dan soda dingin.',
+    category: 'Non Kopi',
+    stock: 40
   },
   {
     id: 17,
-    name: "Kopi Susu Pandan",
+    sku: 'ULU-KOP-005',
+    name: 'Kopi Susu Pandan',
     price: 28000,
-    image: "/assets/img/kopsupandan.jpeg",
-    description: "Paduan kopi susu gurih dengan aroma wangi pandan alami yang menenangkan.",
-    category: "Kopi",
-    stock: 40,
-    rating: 4.9,
-    isFeatured: false
+    image: '/assets/img/kopsupandan.jpeg',
+    description: 'Kopi susu gurih dengan aroma wangi pandan alami.',
+    category: 'Kopi',
+    stock: 40
   },
   {
     id: 18,
-    name: "Kopi Susu Vanilla",
+    sku: 'ULU-KOP-006',
+    name: 'Kopi Susu Vanilla',
     price: 28000,
-    image: "/assets/img/kopsuvanila.jpeg",
-    description: "Espresso bertemu susu segar dan ekstrak vanilla madagascar yang lembut dan manis.",
-    category: "Kopi",
-    stock: 40,
-    rating: 4.8,
-    isFeatured: false
+    image: '/assets/img/kopsuvanila.jpeg',
+    description: 'Espresso dengan susu segar dan ekstrak vanilla madagascar.',
+    category: 'Kopi',
+    stock: 40
   }
 ];
-
-export const categories = ["Semua", "Kopi", "Non Kopi", "Makanan", "Snack"];
-
-export const formatRupiah = (number) => {
-  return new Intl.NumberFormat("id-ID", {
-    style: "currency",
-    currency: "IDR",
-    minimumFractionDigits: 0,
-    maximumFractionDigits: 0
-  }).format(number);
-};
-
